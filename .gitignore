@@ -17,3 +17,7 @@ __pycache__/
 # Temporary files
 *.log
 .DS_Store
+
+*.pkl
+
+!models/amazon_review_prediction_bundle.pkl
